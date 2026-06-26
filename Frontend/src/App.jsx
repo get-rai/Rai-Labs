@@ -3,6 +3,7 @@ import Navbar from "../Components/navbar";
 import Home from "../Components/home";
 import Research from "../Components/research";
 import EcosystemSection from "../Components/product";
+import About from "../Components/about";
 
 function App() {
   return (
@@ -42,9 +43,9 @@ function App() {
 
       <section
         id="contact"
-        style={{ height: "100vh", background: "#bbb", padding: "100px 20px" }}
+        style={{ height: "100vh", background: "black", padding: "100px 20px" }}
       >
-        <h1>Contact Section</h1>
+        <About />
       </section>
     </div>
   );
