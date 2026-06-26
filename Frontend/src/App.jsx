@@ -1,5 +1,8 @@
 import React from "react";
 import Navbar from "../Components/navbar";
+import Home from "../Components/home";
+import Research from "../Components/research";
+import EcosystemSection from "../Components/product";
 
 function App() {
   return (
@@ -12,29 +15,29 @@ function App() {
         style={{
           height: "100vh",
           width: "100%",
-          background: "#23e851",
-          padding: "100px 20px",
+          margin: 0,
+          padding: 0,
         }}
       >
-        <h1>Home </h1>
+        <Home />
       </section>
 
       <section
         id="about"
         style={{
-          height: "100vh",
-          background: "#da1313",
+          height: "130vh",
+          background: "black",
           padding: "100px 20px",
         }}
       >
-        <h1>About Section</h1>
+        <Research />
       </section>
 
       <section
         id="services"
-        style={{ height: "100vh", background: "#ccc", padding: "100px 20px" }}
+        style={{ height: "100vh", background: "black", padding: "100px 20px" }}
       >
-        <h1>Services Section</h1>
+        <EcosystemSection />
       </section>
 
       <section

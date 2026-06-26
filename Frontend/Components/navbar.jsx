@@ -11,13 +11,14 @@ function Navbar() {
         background: "#333",
         color: "#fff",
         display: "flex",
+        zIndex: 9999,
         justifyContent: "space-between",
         alignItems: "center",
         padding: "15px 30px",
         boxSizing: "border-box",
       }}
     >
-      <h2>My LOGO</h2>
+      <h2>Rai Labs</h2>
       <ul
         style={{
           display: "flex",
