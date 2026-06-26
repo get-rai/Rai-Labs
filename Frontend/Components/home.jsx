@@ -2,6 +2,14 @@ import React from "react";
 import video from "../public/blockchain.mp4";
 
 function Home() {
+  // handle scroll
+  const handleScroll = () => {
+    const element = document.getElementById("about");
+    if (element) {
+      // Modern browser native smooth scrolling
+      element.scrollIntoView({ behavior: "smooth" });
+    }
+  };
   return (
     <div
       style={{
@@ -60,6 +68,7 @@ function Home() {
         </p>
 
         <button
+          onClick={handleScroll}
           style={{
             marginTop: "30px",
             padding: "15px 35px",
