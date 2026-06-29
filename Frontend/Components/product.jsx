@@ -2,10 +2,10 @@ import React from "react";
 
 function EcosystemSection() {
   const tags = [
-    "BLOCK EXPLORER",
-    "STAKING DASHBOARD",
-    "MCP TOOLKIT",
-    "VALIDATOR MONITORING",
+    "NFT",
+    "Healthcare Record",
+    "Decentralized Identity",
+    "Hyperledger Fabric",
     "SECURITY RESEARCH",
   ];
 
@@ -36,7 +36,7 @@ function EcosystemSection() {
               textTransform: "uppercase",
             }}
           >
-            — ASTER ECOSYSTEM —
+            — Rai ECOSYSTEM —
           </span>
           <h2
             style={{
@@ -47,7 +47,7 @@ function EcosystemSection() {
               letterSpacing: "-1px",
             }}
           >
-            Deep expertise in the Aster chain
+            Deep expertise in the Blockchain
             <span style={{ color: "#d45d1e" }}>.</span>
           </h2>
           <p
@@ -58,10 +58,11 @@ function EcosystemSection() {
               maxWidth: "480px",
             }}
           >
-            Kairos Lab is one of the most active independent contributors to the
-            Aster ecosystem — from building its first block explorer and
-            validator dashboards to shipping open-source developer tooling and
-            continuous security research.
+            Rai Labs is committed to exploring the future of Web3 through
+            blockchain research, smart contract development, decentralized
+            identity, cryptography, and open-source innovation. Our goal is to
+            create technologies that are secure, transparent, and accessible to
+            everyone.
           </p>
         </div>
 
@@ -122,7 +123,7 @@ function EcosystemSection() {
               fontWeight: "bold",
             }}
           >
-            AsterScan
+            X - Data Structure
           </h3>
           <p
             style={{
@@ -132,9 +133,7 @@ function EcosystemSection() {
               marginBottom: "20px",
             }}
           >
-            First independent block explorer for Aster Chain. Live transaction
-            lookup, validator health grid, and a full staking dashboard — built
-            from scratch by Kairos Lab.
+            A new Data Structure to support a new kind of Blockchain network
           </p>
           <span
             style={{
@@ -144,7 +143,7 @@ function EcosystemSection() {
               fontWeight: "bold",
             }}
           >
-            PRODUCTION · LIVE
+            . Upcoming
           </span>
         </div>
 
@@ -175,7 +174,7 @@ function EcosystemSection() {
               fontWeight: "bold",
             }}
           >
-            Open Source Toolkit
+            DateRoc
           </h3>
           <p
             style={{
@@ -185,9 +184,9 @@ function EcosystemSection() {
               marginBottom: "20px",
             }}
           >
-            Public tooling shipped for the Aster ecosystem — connectors, MCP
-            servers, validator dashboards, and developer skills hubs. Every line
-            of infrastructure built in the open, fully auditable.
+            Investigating decentralized identity and blockchain technologies to
+            create tamper-proof, user-controlled relationship records that
+            enhance trust while preserving privacy.
           </p>
           <span
             style={{
@@ -197,7 +196,7 @@ function EcosystemSection() {
               fontWeight: "bold",
             }}
           >
-            OPEN SOURCE · MAINTAINED
+            . Upcoming
           </span>
         </div>
       </div>

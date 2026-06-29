@@ -4,32 +4,35 @@ function Research() {
   // Sample data array mimicking the items in your screenshot
   const cards = [
     {
-      meta: "ERC-8227 · STYX L0",
-      title: "FORTRESS",
-      subtitle: "Post-Quantum Base Layer",
-      desc: "ML-KEM-768, ML-DSA-87, SLH-DSA integration at the Ethereum account model level. Quantum-resistant key derivation and signature verification as native opcodes.",
-      tag: "OFFICIALLY NUMBERED",
+      meta: "IP-01 · DIGITAL OWNERSHIP",
+      title: "Non-Fungible Tokens (NFTs)",
+      subtitle: "NFTs and intellectual property rights for digital artists",
+      desc: "Exploring how NFTs establish digital ownership, protect intellectual property, and enable artists to securely monetize and license their creative works on blockchain.",
+      tag: "DIGITAL OWNERSHIP",
     },
+
     {
-      meta: "ERC-8228 · STYX L1",
-      title: "VEIL",
-      subtitle: "Zero-Knowledge Proof Layer",
-      desc: "Native ZK proof verification in EVM. Circuits run inside the protocol without external verifier contracts — reducing gas cost by 40-60x for typical use cases.",
-      tag: "OFFICIALLY NUMBERED",
+      meta: "HEALTH-02 · HEALTHCARE",
+      title: "Hyperledger Fabric",
+      subtitle: "Using blockchain to secure Electronic Health Records (EHR)",
+      desc: "Researching permissioned blockchain solutions with Hyperledger Fabric to ensure secure, tamper-proof, and privacy-preserving management of Electronic Health Records.",
+      tag: "HEALTHCARE",
     },
+
     {
-      meta: "ERC-8229 · STYX L2",
-      title: "PRISM",
-      subtitle: "Fully Homomorphic Encryption",
-      desc: "FHE integration details and confidential smart contract execution capabilities deployed natively to secure off-chain states directly on-chain.",
-      tag: "OFFICIALLY NUMBERED",
+      meta: "INSURE-03 · AUTOMATION",
+      title: "Smart Contracts",
+      subtitle: "Smart contracts in automating insurance claim settlements",
+      desc: "Investigating blockchain-based smart contracts to automate insurance claim processing, reduce fraud, and improve transparency and efficiency in settlements.",
+      tag: "AUTOMATION",
     },
+
     {
-      meta: "ERC-8231 · STYX L3",
-      title: "OBLIVION",
-      subtitle: "Cryptographic Amnesia",
-      desc: "Enforcing ephemeral state constraints and forward secrecy mechanics inside the state transition function to prevent historical data tracking.",
-      tag: "OFFICIALLY NUMBERED",
+      meta: "ID-07 · IDENTITY",
+      title: "Decentralized Identity",
+      subtitle: "Self-Sovereign Credentials",
+      desc: "Building secure self-sovereign identity systems using verifiable credentials and decentralized identifiers.",
+      tag: "DRAFT STANDARD",
     },
   ];
 
@@ -60,7 +63,7 @@ function Research() {
             paddingBottom: "5px",
           }}
         >
-          RESEARCH
+          --- RESEARCH ---
         </span>
         <h2
           style={{
@@ -71,14 +74,16 @@ function Research() {
             letterSpacing: "1px",
           }}
         >
-          STYX<span style={{ color: "#ff4500" }}>.</span> Four EIPs
-          <span style={{ color: "#ff4500" }}>.</span> One standard
+          Research<span style={{ color: "#ff4500" }}>.</span> Innovation
+          <span style={{ color: "#ff4500" }}>.</span> Development
           <span style={{ color: "#ff4500" }}>.</span>
         </h2>
         <p style={{ color: "#666", lineHeight: "1.6", fontSize: "1.1rem" }}>
-          Kairos Lab authored four official Ethereum Improvement Proposals to
-          ship post-quantum cryptography, FHE, and cryptographic amnesia to the
-          Ethereum protocol. Rare for a solo researcher.
+          Rai Lab is an independent blockchain research initiative focused on
+          investigating emerging technologies such as smart contracts,
+          decentralized identity, healthcare on blockchain, NFT ownership, and
+          cryptographic security. We aim to contribute high-quality research,
+          open-source projects, and innovative solutions to the Web3 ecosystem.
         </p>
       </div>
 
@@ -149,21 +154,7 @@ function Research() {
             </div>
 
             {/* Tag Button at bottom */}
-            <div>
-              <span
-                style={{
-                  border: "1px solid #d45d1e",
-                  color: "#d45d1e",
-                  fontSize: "0.7rem",
-                  padding: "4px 10px",
-                  letterSpacing: "1px",
-                  borderRadius: "2px",
-                  display: "inline-block",
-                }}
-              >
-                {card.tag}
-              </span>
-            </div>
+            {/* currently removing  */}
           </div>
         ))}
       </div>
