@@ -1,6 +1,6 @@
 import React from "react";
-import video from "../public/blockchain.mp4";
-
+import video from "/blockchain.mp4";
+// const video = "/blockchain.mp4";
 function Home() {
   // handle scroll
   const handleScroll = () => {
@@ -34,6 +34,7 @@ function Home() {
       >
         <source src={video} type="video/mp4" />
       </video>
+      
 
       {/* Dark Overlay */}
       <div

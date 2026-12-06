@@ -1,5 +1,6 @@
 import React from "react";
 import Navbar from "../Components/navbar";
+import Blog from "../Components/blog";
 import Home from "../Components/home";
 import Research from "../Components/research";
 import EcosystemSection from "../Components/product";
@@ -32,6 +33,17 @@ function App() {
         }}
       >
         <Research />
+      </section>
+      <section
+        id="home"
+        style={{
+          height: "100vh",
+          width: "100%",
+          margin: 0,
+          padding: 0,
+        }}
+      >
+        <Blog />
       </section>
 
       <section

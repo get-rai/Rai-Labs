@@ -36,7 +36,7 @@ function About() {
             lineHeight: "1.1",
           }}
         >
-          MRS. Sangeeta
+          MR. Abhishek
         </h1>
 
         {/* Clean minimal separator line */}
@@ -134,7 +134,8 @@ function About() {
               letterSpacing: "0.5px",
             }}
           >
-            rairamkishore13@gmail.com
+            programsbyabhishek@gmail.com
+
           </a>
         </div>
       </div>
