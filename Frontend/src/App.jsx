@@ -35,7 +35,7 @@ function App() {
         <Research />
       </section>
       <section
-        id="home"
+        id="blog"
         style={{
           height: "100vh",
           width: "100%",

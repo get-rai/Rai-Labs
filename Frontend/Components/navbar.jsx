@@ -52,6 +52,19 @@ function Navbar() {
             Research
           </Link>
         </li>
+        {/* blog */}
+        <li style={{ margin: "0 15px" }}>
+          <Link
+            to="blog"
+            spy={true}
+            smooth={true}
+            offset={-70}
+            duration={500}
+            style={{ cursor: "pointer" }}
+          >
+            Blogs
+          </Link>
+        </li>
         <li style={{ margin: "0 15px" }}>
           <Link
             to="services"
